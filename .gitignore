@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+.claude/settings.local.json
+guide/source/print.html
+guide/source/web.html
+/drafts/
+/screenshots/

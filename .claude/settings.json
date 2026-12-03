@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(iv-linkedin-post)",
+      "Bash(python3 .claude/skills/iv-linkedin-post/scripts/scan.py:*)"
+    ]
+  },
+  "enabledPlugins": {
+    "caveman@caveman": false,
+    "ponytail@ponytail": false,
+    "superpowers@superpowers-dev": false,
+    "ecc@ecc": false,
+    "claude-mem@thedotmack": false,
+    "claude-mem-cowork@thedotmack": false
+  }
+}
