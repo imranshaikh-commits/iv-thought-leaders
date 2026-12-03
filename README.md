@@ -12,10 +12,11 @@ Pick one. You only do this once.
 
 ### A. Claude Code (desktop app), the quick way
 
-Start a new thread and paste this, with the link to this page added at the end:
+Start a new thread and paste this:
 
-> Download this GitHub repository into a new folder on my computer called IV-Thought-Leaders.
-> Read its README, then tell me how to open a new thread in that folder.
+> Download https://github.com/imranshaikh-commits/iv-thought-leaders into a new folder on my
+> computer called IV-Thought-Leaders. Read its README, then tell me how to open a new thread in
+> that folder.
 
 Open a new thread in that folder, accept the trust prompt, and type `start`.
 
